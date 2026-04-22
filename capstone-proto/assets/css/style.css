@@ -1,0 +1,76 @@
+/* style.css */
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #6c757d;
+    --danger-color: #dc3545;
+    --success-color: #198754;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+#map {
+    height: 600px;
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.sidebar {
+    height: 100vh;
+    background: #fff;
+    border-right: 1px solid #dee2e6;
+    padding: 20px;
+}
+
+.report-card {
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+
+.report-card:hover {
+    transform: scale(1.02);
+}
+
+.weather-widget {
+    background: linear-gradient(135deg, #00d2ff 0%, #3a7bd5 100%);
+    color: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.severity-high { border-left: 5px solid var(--danger-color); }
+.severity-medium { border-left: 5px solid #ffc107; }
+.severity-low { border-left: 5px solid var(--success-color); }
+
+/* Chatbot Custom Scrollbar */
+#ai-messages::-webkit-scrollbar,
+#ai-info-panel::-webkit-scrollbar {
+    width: 6px;
+}
+
+#ai-messages::-webkit-scrollbar-track,
+#ai-info-panel::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+#ai-messages::-webkit-scrollbar-thumb,
+#ai-info-panel::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+#ai-messages::-webkit-scrollbar-thumb:hover,
+#ai-info-panel::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+#ai-messages,
+#ai-info-panel {
+    scrollbar-width: thin;
+    scrollbar-color: #888 #f1f1f1;
+}
